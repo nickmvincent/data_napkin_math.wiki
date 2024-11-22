@@ -1,5 +1,5 @@
-Welcome to the data_napkin_math wiki!
+Welcome to the Data Napkin Math wiki!
 
-Features
-- scale the units for human readability (e.g. specify "millions of dollars")
-- support "related inputs" to quickly switch between multiple options in a scenario (e.g. swap out OpenAI revenue for Anthropic Revenue)
+For contributing information see (and ask questions about) the [Contributor Guide](Contributor-Guide).
+
+For detailed information about how the underlying data is structured right now (important if you'd like to suggest small tweaks or add new data), see the [Data Schema](Data-Schema).
