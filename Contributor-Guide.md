@@ -54,7 +54,7 @@ Here are some examples:
 - total_tokens__llama3__tokens: Represents the total number of tokens used in the Llama3 dataset.- yearly_revenue__openai__dollars: Refers to the yearly revenue of OpenAI in dollars.
 - average_tokens_per_contribution__redpajama__tokens_per_contribution: Represents the average number of tokens per contribution in the RedPajama dataset.
 
-See Data Schema page for more information.
+See [Data Schema](Data-Schema) page for more information.
 
 ## Questions or Feedback?
 
