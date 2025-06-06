@@ -1,10 +1,12 @@
 # Contributor Guide for Data Napkin Math
 
-Thank you for your interest in contributing to Data Napkin Math! There are three main ways you can get involved and help improve this project: submitting pull requests via GitHub, opening an issue via GitHub, or leaving comments in a public Google Docs/Sheets (see README and the active site for the latest link).
+Thank you for your interest in contributing to Data Napkin Math! There are three main ways you can get involved and help improve this project: 
 
-## Option 1: Make Contributions via GitHub (Edit `data.yaml`)
+1. Google Form: Submit suggestions via a Google form [here](https://forms.gle/5AB1gK99fdbSFeMx7).
+2. Open a GitHub Issue [here](https://github.com/nickmvincent/data_napkin_math/issues) with your thoughts.
+2.  **Pull Requests via GitHub**: Edit or add files to the `data` directory run `node src/buildSite.ts` to validate that your edits meet the schema requirements and that you calculations are runnable, and then submit your changes as Pull Request.
 
-If you are comfortable with Git and GitHub, you can contribute directly by editing the data file used by the web application. This will ensure your changes are reviewed, merged, and become part of the project history.
+If you are comfortable with git and GitHub, you are encouraged to contribute directly by editing the data files used by the web application. This will ensure your changes are reviewed, merged, and become part of the project history.
 
 ### Steps to Contribute via GitHub
 
@@ -13,37 +15,23 @@ If you are comfortable with Git and GitHub, you can contribute directly by editi
    ```
    git clone https://github.com/your-username/data-napkin-math.git
    ```
-3. **Edit `data.yaml`**: The key data file is `data.yaml`. This file contains all of the input values and scenarios that are used in the project.
-4. **Make Changes**: Modify the values in `data.yaml` as needed. You can adjust current figures, add new inputs, or update descriptions.
-5. **Commit Your Changes**: Commit your changes locally with a clear commit message.
+3. **Edit content in `data`.
+4. **Commit Your Changes**: Commit your changes locally with a clear commit message.
    ```
-   git commit -am "Updated default values for training data"
+   git commit -am "Updated estimated dataset size in tokens for AI-Model-1000"
    ```
-6. run tests to verify the data schema is valid and the scenarios all "resolve" -- `npm test`
-7. **Push and Create Pull Request**: Push your changes to your forked repository and create a pull request (PR) against the original repository.
+5. **Try to build the site**: Run `node src/buildSite.ts`
+6. **Push and Create Pull Request**: Push your changes to your forked repository and create a pull request (PR) against the original repository.
 
 ## Option 2: Open a GitHub issue
 
 If cloning the repo and submitting a PR seem a bit too high friction, you can also suggest changes via a GitHub issue. For now, provide as many details as possible. In the future, we may provide a required template for making changes via Issues.
 
+## Option 3: Leave Comments in a Google form
 
-## Option 3: Leave Comments in the Public Google Sheets and Docs
+If you are less familiar with GitHub or prefer a simpler way to contribute, you can send us comments via a Google form.
 
-If you are less familiar with GitHub or prefer a simpler way to contribute, you can leave comments in our public Google Sheet. This is an easy way to provide feedback or suggest new data inputs without needing to handle code.
-
-### Steps to Contribute via Google Drive
-
-1. **Access the Public Google Sheet**: You can access a comment link to the Drive folder with inputs and calculations via the README file and the project page.
-2. **Review Existing Data**: Look through the existing inputs and values.
-3. **Leave Comments**: You can suggest changes or add information by adding comments directly to the relevant cells. Please be as specific as possible, indicating the exact changes you recommend and why.
-
-Note: If you want to receive credit for your contributions, please include a username or identifier (e.g. a GitHub handle, a Twitter handle, etc.) 
-
-### Guidelines for Google Sheet Comments
-
-- **Clarity**: Make sure your comments are clear and easy to understand.
-- **Context**: Include enough context about why you think the value or information should be changed.
-
+Note: If you want to receive credit for your contributions, please include contact info and a username or identifier (e.g. a GitHub handle, a Twitter handle, etc.) 
 
 ## Naming Scheme for Variables
 
